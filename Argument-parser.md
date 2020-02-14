@@ -42,3 +42,7 @@ Gets value of the argument  with `name`.
 Gets value of argument and do check type of the argument. This function should be used while working with string arguments, so no pointer will lead to memory corruption.
 * `name` – name of the argument
 * `type` – expected type of value returned
+
+`bool argument_check(char* name)`
+Checks that argument was supplied in the command line.
+* `name` – name of the argument
