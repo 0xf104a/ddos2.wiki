@@ -10,3 +10,8 @@ This function should accepts and returns configurations. It also should register
 This function is called after arguments being parsed and all modules were loaded. So it should work with [arguments](https://github.com/Andrewerr/ddos2/wiki/Argument-parser).
 ## mod_on_run
 This function should be a stub if your module could not be run as attack(e.g. it implements network interface). It is called if and only if user passed `--module <YOUR_MODULE_NAME>` to arguments. **NOTICE:** it is not clear yet what part of attack would be done by main program, so when this information would be clarified this page will be updated.
+# Building
+To build your module you can use any build system. However, you want to main build system to build it automatically you should do the following:
+* Move your sources to `ddos2/modules/<your_module_name>`
+* Write `build.sh` in above mentioned folder
+* Add `<your_module_name>` to array called `MODULES` in `ddos2/build.sh`
